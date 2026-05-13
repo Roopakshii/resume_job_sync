@@ -1,0 +1,52 @@
+ARYAN MEHTA
+Software Engineer | AI/ML Enthusiast
+📧 aryan.mehta@email.com | 📞 +91 98765 43210 | 🔗 github.com/aryanmehta | 📍 Bengaluru, India
+
+PROFESSIONAL SUMMARY
+Results-driven Software Engineer with 3+ years of experience building scalable web applications and data pipelines. Passionate about machine learning and NLP. Experienced with Python, Flask, and cloud deployment on AWS.
+
+WORK EXPERIENCE
+
+Software Engineer – DataVista Technologies, Bengaluru
+Jan 2022 – Present
+• Developed and deployed 4 RESTful APIs using Python Flask, serving 50,000+ daily requests with 99.9% uptime
+• Built an internal NLP pipeline for customer feedback classification using scikit-learn, achieving 87% accuracy
+• Reduced database query time by 42% by optimizing PostgreSQL indexes and implementing Redis caching
+• Collaborated in an Agile team of 8 engineers using Jira and GitHub; participated in daily standups and sprint reviews
+• Containerized 3 microservices using Docker, reducing deployment time from 2 hours to 15 minutes
+
+Junior Developer – Nexus Web Solutions, Pune
+Jul 2020 – Dec 2021
+• Built responsive frontend components using React and JavaScript for 12 client projects
+• Integrated third-party REST APIs (Stripe, Twilio, Google Maps) into web applications
+• Wrote unit tests using pytest, maintaining 78% code coverage across core modules
+
+EDUCATION
+B.Tech in Computer Science – Pune Institute of Technology
+CGPA: 8.4/10 | 2016–2020
+
+SKILLS
+Languages: Python, JavaScript, TypeScript, SQL, Bash
+Frameworks: Flask, React, FastAPI, Node.js
+ML/AI: scikit-learn, pandas, numpy, NLTK, TF-IDF, machine learning
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Git, CI/CD, Linux
+Tools: Jira, Postman, VS Code, Jupyter Notebook
+
+PROJECTS
+
+ResumeAI – AI-Powered Resume Analyzer (Personal Project)
+• Built an NLP system using TF-IDF and cosine similarity to match resumes with job descriptions
+• Used NLTK for tokenization, lemmatization, and stopword removal
+• Deployed on AWS EC2 with a Streamlit frontend
+
+SentimentScope – Real-time Twitter Sentiment Analyzer
+• Scraped 100K+ tweets using Twitter API and classified sentiment with 91% accuracy
+• Used scikit-learn Naive Bayes classifier with custom feature engineering
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect – Associate (2023)
+• Google Data Analytics Professional Certificate (2022)
+
+LANGUAGES
+English (Fluent), Hindi (Native), Marathi (Conversational)

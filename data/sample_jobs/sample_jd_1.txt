@@ -1,0 +1,40 @@
+Senior Machine Learning Engineer – NLP & Conversational AI
+Company: NeuralPath Technologies | Location: Bengaluru / Remote | Type: Full-time
+
+ABOUT THE ROLE
+We are looking for a Senior Machine Learning Engineer specialising in NLP and Conversational AI to join our AI Platform team. You will design, train, and deploy large-scale language models and intelligent pipelines that power our products used by 2M+ users.
+
+RESPONSIBILITIES
+• Design and implement production-grade NLP pipelines: tokenization, named entity recognition (NER), text classification, semantic search
+• Fine-tune and deploy transformer-based models (BERT, GPT, T5) using HuggingFace Transformers
+• Build and maintain MLOps infrastructure using MLflow, Airflow, and Kubernetes
+• Collaborate with data engineers to build feature stores and scalable data pipelines using Apache Spark and Hadoop
+• Conduct A/B testing and statistical analysis to evaluate model performance and drive product decisions
+• Write clean, testable Python code following best practices; conduct code reviews
+• Work with cross-functional teams including Product, Engineering, and Research in an Agile environment
+• Deploy models on AWS (SageMaker, Lambda, S3, EC2) and optimise for latency and cost
+• Mentor junior engineers and contribute to technical roadmap discussions
+
+REQUIRED SKILLS & QUALIFICATIONS
+• 4+ years of experience in Machine Learning / NLP engineering
+• Expert-level Python programming (NumPy, Pandas, scikit-learn, TensorFlow or PyTorch)
+• Deep understanding of NLP concepts: TF-IDF, word embeddings (Word2Vec, GloVe, FastText), transformer attention
+• Hands-on experience with HuggingFace, BERT, GPT-style models
+• Strong knowledge of deep learning frameworks: TensorFlow, PyTorch, Keras
+• Experience with MLOps: MLflow, Kubeflow, model versioning, monitoring
+• Cloud: AWS (SageMaker, EC2, S3, Lambda) or GCP / Azure equivalent
+• Proficiency with Docker and Kubernetes for containerised deployments
+• Strong SQL skills; experience with NoSQL (MongoDB, DynamoDB)
+• Excellent communication and collaboration skills; prior experience in Agile / Scrum teams
+
+NICE TO HAVE
+• Publications or contributions to open-source NLP projects
+• Experience with reinforcement learning from human feedback (RLHF)
+• Knowledge of data privacy regulations (GDPR, CCPA)
+• Experience with streaming data platforms (Kafka, Kinesis)
+
+WHAT WE OFFER
+• Competitive salary + ESOPs
+• Remote-first culture
+• Learning budget of ₹1,00,000/year
+• Top-tier health insurance for you and your family
